@@ -1,0 +1,61 @@
+# WordPress Headless Next.js Blog
+
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
+![Experience](https://img.shields.io/badge/Experience-22%2B_Years-orange?style=for-the-badge)
+![Projects](https://img.shields.io/badge/Projects-250%2B-blue?style=for-the-badge)
+
+> Headless WordPress blog: GraphQL queries, reading time and related posts logic.
+
+Built by **Rana Yasir** — Senior Full-Stack Developer & UI/UX Lead, Founder of **FastekDot** (16-member team). Verified track record: FastekDot agency on Upwork since 2011, $30K+ earnings, 228 completed jobs, 250+ projects overall.
+
+## ✨ Features
+- ✅ GraphQL queries
+- ✅ Reading time
+- ✅ Related posts
+- ✅ ISR-ready routes
+
+## 🏗️ Architecture
+```text
+wordpress-headless-nextjs-blog/
+├── README.md          # This document
+├── src/
+│   ├── index.js       # Core business logic (tested)
+│   └── index.test.js  # Node test suite
+└── lib/wordpress.js  # Stack-specific sample
+```
+
+## 🛠️ Tech Stack
+| Area | Technology |
+|---|---|
+| Category | Headless WordPress |
+| Core logic | JavaScript (Node.js, zero dependencies) |
+| Sample | `lib/wordpress.js` |
+| Testing | Node built-in test runner |
+
+## 🚀 Setup
+```bash
+git clone https://github.com/sameerjeez88-max/my-portfolio.git
+cd my-portfolio/wordpress-headless-nextjs-blog
+node --test src/index.test.js
+```
+
+## 💡 Usage
+```js
+const { readingMinutes } = require('./src/index.js');
+console.log(readingMinutes); // see src/index.test.js for worked examples
+```
+
+## 🧪 Testing
+```bash
+node --test src/index.test.js
+```
+Core logic is covered by unit tests with realistic worked examples.
+
+## 🗺️ Roadmap
+- [ ] Live demo deployment
+- [ ] Expanded test coverage
+- [ ] Additional integrations
+
+## 👨‍💻 Author
+**Rana Yasir Mahy Ud Din** — Senior Full-Stack Developer & UI/UX Lead, Founder of FastekDot.
+🌐 Portfolio: https://ranayasir.unaux.com · 💼 LinkedIn: https://www.linkedin.com/in/rana-yasir-mahy-ud-din/
